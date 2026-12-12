@@ -23,3 +23,10 @@ To know more about this tool, please refer to the `README.md` file inside the `t
 #### Tileset Editor
   
 This tool allows to extract fragments of a tileset and inject it back into the tileset once you're done editing the fragments. To understand why I developed this tool, please refer to the `README.md` file inside the `tileset_editor` folder ;
+
+#### Lenny Modding Tool
+
+This tool allows to easily customize the textures of Lenny in the movie viewer menu : you can have fun changing its colours to make it look like Woody, Buzz, Rex… or even go for combinations, each one more outlandish than the last! When you're happy with a combination, don't forget to save it as a theme! For now, the textures have to be manually inserted into the data/level06/level1t2.ngn file in the game using ToyTwoToolbox.
+
+![Screenshot of the tool](lenny_modding_tool/assets/screenshot.png)
+![Screenshot of the tool's effect in game](lenny_modding_tool/assets/screenshot2.png)
